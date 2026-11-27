@@ -173,6 +173,6 @@ Only one model rebuilt. You already know how to select models by hand. **Hold on
 
 3. Here's the one that matters. Look at the DAG in section 3. **You edit `stg_payments.sql`**. Which of the six models genuinely need rebuilding, and which are unaffected? Write down your list. We'll have dbt generate the same list mechanically in Docs 03, and you'll want to compare.
     
-    - Answer: Models that need rebuilding are `int_order_payments`, `orders`, `customers`. Unaffected models are `stg_customers`, `stg_orders`.
+    - Answer: Models that need rebuilding are `stg_payments`, `int_order_payments`, `orders`, `customers`. Unaffected models are `stg_customers`, `stg_orders`.
     
 Next: **Docs 02 — adding `ci` and `prod`**.
